@@ -69,3 +69,9 @@ _This repository is actively maintained as I progress through my machine learnin
 **Current Status**: Building mathematical foundations and implementing basic algorithms
 **Next Milestone**: Complete implementation of all classical machine learning algorithms
 **Long-term Goal**: Transition to deep learning implementations while maintaining the same first-principles approach
+
+## Development log
+
+### 2026-04-08
+- Simplify the training loop so the reported count matches the count actually performed.
+- Extract the autograd engine so the message is written once and read by everyone.
