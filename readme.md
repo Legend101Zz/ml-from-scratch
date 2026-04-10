@@ -75,3 +75,6 @@ _This repository is actively maintained as I progress through my machine learnin
 ### 2026-04-08
 - Simplify the training loop so the reported count matches the count actually performed.
 - Extract the autograd engine so the message is written once and read by everyone.
+
+### 2026-04-10
+- Pin the makemore notebook so a truncated input is rejected rather than silently accepted.
