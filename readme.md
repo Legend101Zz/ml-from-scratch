@@ -78,3 +78,7 @@ _This repository is actively maintained as I progress through my machine learnin
 
 ### 2026-04-10
 - Pin the makemore notebook so a truncated input is rejected rather than silently accepted.
+
+### 2026-04-11
+- Extract the micrograd graph so the retry stops at the first success.
+- Validate the batch sampler so a failure names the thing that actually failed.
