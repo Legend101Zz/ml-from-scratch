@@ -82,3 +82,6 @@ _This repository is actively maintained as I progress through my machine learnin
 ### 2026-04-11
 - Extract the micrograd graph so the retry stops at the first success.
 - Validate the batch sampler so a failure names the thing that actually failed.
+
+### 2026-04-13
+- Land the autograd engine so the ordering holds across runs.
