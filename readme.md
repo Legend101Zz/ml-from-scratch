@@ -85,3 +85,6 @@ _This repository is actively maintained as I progress through my machine learnin
 
 ### 2026-04-13
 - Land the autograd engine so the ordering holds across runs.
+
+### 2026-05-10
+- Extract the batch sampler so a failure names the thing that actually failed.
