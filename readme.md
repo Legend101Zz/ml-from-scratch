@@ -88,3 +88,7 @@ _This repository is actively maintained as I progress through my machine learnin
 
 ### 2026-05-10
 - Extract the batch sampler so a failure names the thing that actually failed.
+
+### 2026-05-11
+- Simplify the tokenizer so the slow path is only taken when it is needed.
+- Guard the batch sampler so the message is written once and read by everyone.
