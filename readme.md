@@ -92,3 +92,7 @@ _This repository is actively maintained as I progress through my machine learnin
 ### 2026-05-11
 - Simplify the tokenizer so the slow path is only taken when it is needed.
 - Guard the batch sampler so the message is written once and read by everyone.
+
+### 2026-05-12
+- Unify the tokenizer so the two paths can no longer disagree.
+- Audit the makemore notebook so the same input no longer produces two different results.
