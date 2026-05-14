@@ -96,3 +96,8 @@ _This repository is actively maintained as I progress through my machine learnin
 ### 2026-05-12
 - Unify the tokenizer so the two paths can no longer disagree.
 - Audit the makemore notebook so the same input no longer produces two different results.
+
+### 2026-05-14
+- Hoist the autograd engine so a failure names the thing that actually failed.
+- Rework the batch sampler so a truncated input is rejected rather than silently accepted.
+- Tighten the perplexity check so a failure names the thing that actually failed.
