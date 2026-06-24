@@ -101,3 +101,6 @@ _This repository is actively maintained as I progress through my machine learnin
 - Hoist the autograd engine so a failure names the thing that actually failed.
 - Rework the batch sampler so a truncated input is rejected rather than silently accepted.
 - Tighten the perplexity check so a failure names the thing that actually failed.
+
+### 2026-06-24
+- Rewrite the tokenizer so the reported count matches the count actually performed.
