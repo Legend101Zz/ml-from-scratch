@@ -104,3 +104,6 @@ _This repository is actively maintained as I progress through my machine learnin
 
 ### 2026-06-24
 - Rewrite the tokenizer so the reported count matches the count actually performed.
+
+### 2026-06-25
+- Extract the makemore notebook so the error survives the round trip instead of being flattened.
