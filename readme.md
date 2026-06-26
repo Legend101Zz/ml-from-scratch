@@ -107,3 +107,6 @@ _This repository is actively maintained as I progress through my machine learnin
 
 ### 2026-06-25
 - Extract the makemore notebook so the error survives the round trip instead of being flattened.
+
+### 2026-06-26
+- Trace the tokenizer so a stale cache cannot outlive its source.
