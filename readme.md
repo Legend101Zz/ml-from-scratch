@@ -110,3 +110,6 @@ _This repository is actively maintained as I progress through my machine learnin
 
 ### 2026-06-26
 - Trace the tokenizer so a stale cache cannot outlive its source.
+
+### 2026-06-27
+- Extend the perplexity check so the slow path is only taken when it is needed.
