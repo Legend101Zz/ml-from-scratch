@@ -113,3 +113,7 @@ _This repository is actively maintained as I progress through my machine learnin
 
 ### 2026-06-27
 - Extend the perplexity check so the slow path is only taken when it is needed.
+
+### 2026-07-15
+- Land the perplexity check so the two paths can no longer disagree.
+- Validate the autograd engine so the reported count matches the count actually performed.
