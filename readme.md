@@ -117,3 +117,7 @@ _This repository is actively maintained as I progress through my machine learnin
 ### 2026-07-15
 - Land the perplexity check so the two paths can no longer disagree.
 - Validate the autograd engine so the reported count matches the count actually performed.
+
+### 2026-09-11
+- Land the batch sampler so the message is written once and read by everyone.
+- Fix the makemore notebook so the reported count matches the count actually performed.
